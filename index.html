@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080810">
+  <meta name="description" content="Meet NEXUS, a desktop AI assistant with YouTube Watch, productivity tools, file utilities and a game development toolkit.">
+  <title>NEXUS | Your desktop. Your workflow.</title>
+  <style>
+    :root{--bg:#080810;--panel:#11111d;--panel2:#171526;--purple:#9a69ff;--purple2:#7045d9;--text:#f6f3ff;--muted:#aaa5bd;--line:rgba(190,160,255,.16);--green:#8ff0c2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,rgba(116,67,210,.27),transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.2em}.logo{width:35px;height:35px;border-radius:11px;background:linear-gradient(145deg,#c4a3ff,#7045d9);display:grid;place-items:center;color:#10091f;font-weight:1000;box-shadow:0 0 28px #8c5bff55}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 18px;font-weight:750;font-size:14px;border:1px solid var(--line);transition:.2s}.navcta,.btn.primary{background:linear-gradient(135deg,#a47aff,#7048db);color:white;border:0;box-shadow:0 8px 30px #8050ec33}.btn:hover,.navcta:hover{transform:translateY(-2px);filter:brightness(1.1)}
+    .hero{text-align:center;padding:100px 0 78px}.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid #9c70ff55;background:#8c5bff14;color:#c9b3ff;border-radius:99px;padding:7px 13px;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}h1{font-size:clamp(52px,9vw,100px);line-height:.98;letter-spacing:-.075em;margin:25px 0 20px;font-weight:950}.gradient{background:linear-gradient(100deg,#fff 10%,#c6aaff 48%,#8c5bff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:660px;margin:0 auto;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}.btn.secondary{background:#ffffff08}.hero-note{margin-top:18px;color:#777188;font-size:12px}
+    .mock{margin:10px auto 0;max-width:920px;border:1px solid #a47aff44;border-radius:20px;background:linear-gradient(145deg,#171326,#0d0d16);padding:13px;box-shadow:0 30px 100px #7045d933}.mockbar{height:28px;display:flex;align-items:center;gap:6px;padding:0 8px;color:#807994;font-size:11px}.orb{height:270px;border-radius:13px;background:radial-gradient(circle at 50% 43%,#a36dff30,transparent 27%),linear-gradient(135deg,#131020,#090910);display:grid;place-items:center;position:relative;overflow:hidden}.orb:before,.orb:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #a47aff45;border-radius:50%;box-shadow:0 0 50px #9b68ff18}.orb:after{width:270px;height:270px;border-style:dashed;animation:spin 35s linear infinite}.core{width:105px;height:105px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f1eaff,#ae86ff 30%,#6435c8 72%,#26113f);box-shadow:0 0 35px #a477ff,0 0 90px #8247e966;z-index:1}.mocklabel{position:absolute;bottom:20px;color:#bcb1d4;font-size:12px;letter-spacing:.16em}@keyframes spin{to{transform:rotate(360deg)}}
+    section{padding:75px 0}.sectionhead{text-align:center;margin-bottom:35px}.kicker{color:#b89aff;text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:850}.sectionhead h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.045em;margin:9px 0}.sectionhead p{color:var(--muted);max-width:620px;margin:auto}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature,.edition,.notice{border:1px solid var(--line);background:linear-gradient(145deg,#151322,#0e0e17);border-radius:17px;padding:23px}.ico{width:40px;height:40px;border-radius:12px;background:#9363ff1c;border:1px solid #a77aff35;display:grid;place-items:center;font-size:19px;margin-bottom:17px}.feature h3,.edition h3{margin:0 0 7px;font-size:17px}.feature p,.edition p{margin:0;color:var(--muted);font-size:14px}.feature:hover{border-color:#a47aff77;transform:translateY(-3px);transition:.2s}.editions{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:780px;margin:auto}.edition{padding:28px}.edition .tag{color:#c8b3ff;font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:850}.edition h3{font-size:25px;margin:8px 0}.edition ul{padding-left:18px;color:var(--muted);font-size:14px}.edition .status{margin-top:18px;padding:10px 12px;border-radius:10px;background:#f3b85b12;border:1px solid #f3b85b33;color:#ffd28b;font-size:12px;font-weight:750}
+    .notice{max-width:850px;margin:0 auto;background:linear-gradient(120deg,#1a1528,#11111b);border-color:#b18aff55}.notice h3{margin:0 0 8px;font-size:20px}.notice p{margin:0;color:var(--muted);font-size:14px}.notice a{color:#c6aaff;text-decoration:underline}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:20px;border-left:2px solid #8f62ee;background:#ffffff05;border-radius:0 12px 12px 0}.step b{display:block;margin-bottom:5px}.step span{color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);padding:28px 0;color:#817b94;font-size:12px}.footerin{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.small{font-size:12px;color:#777188}
+    @media(max-width:760px){.navlinks{display:none}.hero{padding:75px 0 55px}.grid{grid-template-columns:1fr 1fr}.editions,.steps{grid-template-columns:1fr}.orb{height:220px}}@media(max-width:480px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1120px)}.hero p{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#top"><span class="logo">N</span><span>NEXUS</span></a>
+    <nav class="navlinks"><a href="#features">Features</a><a href="#editions">Editions</a><a href="#setup">Setup</a></nav>
+    <a class="navcta" href="#editions">Explore NEXUS</a>
+  </header>
+  <main id="top">
+    <div class="wrap hero">
+      <div class="eyebrow"><span class="dot"></span> DESKTOP AI ASSISTANT</div>
+      <h1>Your workflow.<br><span class="gradient">Connected.</span></h1>
+      <p>NEXUS brings an AI assistant, practical desktop utilities, game-development helpers and YouTube watching into one workspace.</p>
+      <div class="actions"><a class="btn primary" href="#features">Explore features <span aria-hidden="true">&nbsp;↗</span></a><a class="btn secondary" href="#editions">View editions</a></div>
+      <div class="hero-note">Current build: NEXUS 0.5.7 · Prototype release</div>
+      <div class="mock" aria-label="Decorative NEXUS interface concept">
+        <div class="mockbar"><span>●</span><span>●</span><span>●</span><span style="margin-left:auto">NEXUS / DESKTOP</span></div>
+        <div class="orb"><div class="core"></div><div class="mocklabel">N E X U S</div></div>
+      </div>
+    </div>
+
+    <section id="features" class="wrap">
+      <div class="sectionhead"><div class="kicker">One workspace, many tools</div><h2>More than a chat window.</h2><p>Tools designed to help with everyday desktop tasks and creative projects. Availability can depend on your setup and connected services.</p></div>
+      <div class="grid">
+        <article class="feature"><div class="ico">✦</div><h3>AI Assistant</h3><p>Chat with NEXUS and use configured AI providers to help with questions and tasks.</p></article>
+        <article class="feature"><div class="ico">▶</div><h3>YouTube Watch</h3><p>Open YouTube in a dedicated NEXUS window, search or paste a video URL, and navigate playback. Browser fallback is available.</p></article>
+        <article class="feature"><div class="ico">⌘</div><h3>Desktop Utilities</h3><p>Notes, tasks, timers, calculations, file helpers, text tools and system diagnostics.</p></article>
+        <article class="feature"><div class="ico">▦</div><h3>Game Dev Toolkit</h3><p>Create starter project structures and supporting files for Roblox, Godot, Unity and browser games.</p></article>
+        <article class="feature"><div class="ico">▤</div><h3>File & Data Tools</h3><p>Work with common text and data formats, inspect files and organize project materials.</p></article>
+        <article class="feature"><div class="ico">⚙</div><h3>Configurable Setup</h3><p>Set up supported AI provider keys and local preferences from the app's configuration flow.</p></article>
+      </div>
+    </section>
+
+    <section id="editions" class="wrap">
+      <div class="sectionhead"><div class="kicker">Choose your edition</div><h2>Meet the NEXUS editions.</h2><p>Both packages currently share the same desktop foundation. Separate Lite and Normal feature limits are still being developed.</p></div>
+      <div class="editions">
+        <article class="edition"><div class="tag">Edition 01</div><h3>NEXUS Lite</h3><p>A lighter-labelled package for trying the NEXUS experience.</p><ul><li>Desktop assistant foundation</li><li>Productivity and file utilities</li><li>Game development toolkit</li><li>YouTube Watch panel</li></ul><div class="status">Prototype build</div></article>
+        <article class="edition"><div class="tag">Edition 02</div><h3>NEXUS Normal</h3><p>The standard-labelled NEXUS package with the same current core foundation.</p><ul><li>Desktop assistant foundation</li><li>Productivity and file utilities</li><li>Game development toolkit</li><li>YouTube Watch panel</li></ul><div class="status">Prototype build</div></article>
+      </div>
+    </section>
+
+    <section id="setup" class="wrap">
+      <div class="sectionhead"><div class="kicker">Getting started</div><h2>Up and running in a few steps.</h2><p>The current prototype is distributed as a ZIP package, not a standalone installer.</p></div>
+      <div class="steps">
+        <div class="step"><b>01 · Prepare</b><span>Install 64-bit Python 3.11 or 3.12 and extract the NEXUS ZIP into a folder.</span></div>
+        <div class="step"><b>02 · Set up</b><span>Run the edition's setup file and allow the required packages to install.</span></div>
+        <div class="step"><b>03 · Configure</b><span>Launch NEXUS and configure your supported AI provider keys in the app.</span></div>
+      </div>
+      <p class="small" style="text-align:center;margin-top:18px">Embedded YouTube playback requires PyQt6-WebEngine. If it is unavailable, NEXUS can open YouTube in your default browser.</p>
+    </section>
+
+  </main>
+  <footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> NEXUS.</span><span>Built for curious minds and busy desktops.</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
